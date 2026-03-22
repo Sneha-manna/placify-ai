@@ -1,0 +1,62 @@
+name: placify_ai
+description: "AI-powered placement and job preparation mobile app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management & Routing
+  flutter_riverpod: ^2.5.1
+  go_router: ^13.2.0
+
+  # Firebase
+  firebase_core: ^2.25.4
+  firebase_auth: ^4.17.4
+  cloud_firestore: ^4.15.4
+  firebase_storage: ^11.6.4
+  firebase_messaging: ^14.7.19
+  firebase_analytics: ^10.8.4
+  firebase_crashlytics: ^3.4.14
+  google_sign_in: ^6.2.1
+
+  # AI Integration
+  google_generative_ai: ^0.2.2
+
+  # UI & Styling
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  font_awesome_flutter: ^10.7.0
+  percent_indicator: ^4.2.3
+
+  # Forms, PDF & Utils
+  flutter_form_builder: ^10.3.0
+  form_builder_validators: ^11.2.0
+  pdf: ^3.10.8
+  printing: ^5.11.1
+  shared_preferences: ^2.2.2
+  flutter_dotenv: ^5.1.0
+  intl: ^0.20.2
+  uuid: ^4.3.3
+  flutter_screenutil: ^5.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.3.11
+  freezed: ^2.4.7
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
